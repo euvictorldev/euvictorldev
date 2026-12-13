@@ -84,6 +84,9 @@
       <img src="https://img.shields.io/badge/NASA-0B3D91?style=for-the-badge&logo=nasa&logoColor=white" alt="NASA">
       <img src="https://img.shields.io/badge/2x_Critical-red?style=for-the-badge" alt="2x Critical">
       <br>
+      <img src="https://img.shields.io/badge/Shopify-7AB55C?style=for-the-badge&logo=shopify&logoColor=white" alt="Shopify">
+      <img src="https://img.shields.io/badge/Low-yellow?style=for-the-badge" alt="Low">
+      <br>
       <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord">
       <img src="https://img.shields.io/badge/Medium-orange?style=for-the-badge" alt="Medium">
       <img src="https://img.shields.io/badge/Low-yellow?style=for-the-badge" alt="Low">
