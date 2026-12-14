@@ -37,7 +37,7 @@
   </div>
 
   <p dir="auto">
-    <a href="https://euvictorldev.github.io/" target="_blank" rel="noopener noreferrer nofollow"><img src="https://img.shields.io/badge/euvictorldev.github.io-0D0D0D?style=for-the-badge&logo=githubpages&logoColor=A855F7&labelColor=0D0D0D" alt="Portfolio"></a>
+    <a href="https://pixo.nz/" target="_blank" rel="noopener noreferrer nofollow"><img src="https://img.shields.io/badge/euvictorldev.github.io-0D0D0D?style=for-the-badge&logo=githubpages&logoColor=A855F7&labelColor=0D0D0D" alt="Portfolio"></a>
   </p>
 
   <div class="markdown-heading" dir="auto">
